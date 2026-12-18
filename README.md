@@ -31,6 +31,7 @@
 ![Apache](https://img.shields.io/badge/Apache-D22128?style=flat&logo=apache&logoColor=white)
 ![cPanel](https://img.shields.io/badge/cPanel%2FWHM-FF6C2C?style=flat&logo=cpanel&logoColor=white)
 ![Veeam](https://img.shields.io/badge/Veeam-00B336?style=flat&logo=veeam&logoColor=white)
+![Uranium Backup](https://img.shields.io/badge/Uranium%20Backup-2E7D32?style=flat&logo=databricks&logoColor=white)
 
 Também trabalho com Uranium Backup, AhsayACB, GLPI e SonicWall.
 
