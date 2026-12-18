@@ -56,5 +56,5 @@ Também trabalho com Uranium Backup, AhsayACB, GLPI e SonicWall.
 ## 📫 Contato
 
 <!-- Adicione aqui seu LinkedIn ou e-mail, por exemplo: -->
-[![LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-vitor-torresan-15a0552a6/)
+[LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-vitor-torresan-15a0552a6/)
 
